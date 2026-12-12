@@ -1,0 +1,8 @@
+2026-12-12 11:52:08.232564124  Server listening on 0.0.0.0 port 2222.
+2026-12-12 11:52:08.232602955  Server listening on :: port 2222.
+2026-12-12 11:52:09.233506829  Connection to localhost (127.0.0.1) 2222 port [tcp/*] succeeded!
+2026-12-12 11:52:09.246548486  Connection closed by 127.0.0.1 port 34556
+2026-12-12 12:03:49.237799452  Connection closed by 172.17.0.1 port 47618 [preauth]
+2026-12-12 12:04:56.075054247  Failed password for stud2 from 172.17.0.1 port 59776 ssh2
+2026-12-12 12:05:47.197243505  Accepted password for stud2 from 172.17.0.1 port 59776 ssh2
+2026-12-12 12:05:47.310242373  Attempt to write login records by non-root user (aborting)
